@@ -9,6 +9,7 @@ from pydantic import BaseModel, FilePath, PositiveInt, PositiveFloat
 class EvaluatorArgs(BaseModel):
     ref_filename: FilePath
     ref_colname: str
+    query_smiles: Optional[str] = None
 
 
 class BaseConfig(BaseModel):
